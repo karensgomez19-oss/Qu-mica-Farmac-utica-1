@@ -1,0 +1,175 @@
+nivel_1:
+  - codigo: 4007600
+    nombre: Matemáticas Básica
+    prerrequisitos: []
+    correquisitos: []
+
+  - codigo: 4008610
+    nombre: Química General Básica
+    prerrequisitos: []
+    correquisitos: []
+
+  - codigo: 4008601
+    nombre: Laboratorio de Química General Básica
+    prerrequisitos: []
+    correquisitos: [4008610]
+
+  - codigo: 4012400
+    nombre: Seguridad y Salud en el Trabajo
+    prerrequisitos: []
+    correquisitos: []
+
+  - codigo: 4010507
+    nombre: Técnicas de la Comunicación
+    prerrequisitos: []
+    correquisitos: []
+
+  - codigo: 4012402
+    nombre: Desarrollo Humano
+    prerrequisitos: []
+    correquisitos: []
+
+  - codigo: 4012404
+    nombre: Introducción a la Farmacia
+    prerrequisitos: []
+    correquisitos: []
+
+  - codigo: 9040101
+    nombre: English 1
+    prerrequisitos: []
+    correquisitos: []
+
+nivel_2:
+  - codigo: 4008611
+    nombre: Química Orgánica Básica
+    prerrequisitos: [4008610, 4008601]
+    correquisitos: []
+
+  - codigo: 4008603
+    nombre: Laboratorio de Química Orgánica Básica
+    prerrequisitos: [4008601]
+    correquisitos: [4008611]
+
+  - codigo: 4007605
+    nombre: Bioestadística Básica
+    prerrequisitos: [4007600]
+    correquisitos: []
+
+  - codigo: 4008612
+    nombre: Química Analítica Básica
+    prerrequisitos: [4008610, 4008601]
+    correquisitos: []
+
+  - codigo: 4008605
+    nombre: Laboratorio de Química Analítica Básica
+    prerrequisitos: []
+    correquisitos: [4008612]
+
+  - codigo: 4012401
+    nombre: Seminario de Matemáticas Básica
+    prerrequisitos: [4007600]
+    correquisitos: []
+
+  - codigo: 4012406
+    nombre: Salud Pública
+    prerrequisitos: [4012400]
+    correquisitos: []
+
+  - codigo: 4012403
+    nombre: Metodología de la Investigación Cualitativa
+    prerrequisitos: [4007605]
+    correquisitos: [4007605]
+
+  - codigo: 9040102
+    nombre: English 2
+    prerrequisitos: [9040101]
+    correquisitos: []
+
+nivel_3:
+  - codigo: 4009339
+    nombre: Formación Ciudadana y Constitucional
+    prerrequisitos: []
+    correquisitos: []
+
+  - codigo: 4007604
+    nombre: Física Básica
+    prerrequisitos: [4012401]
+    correquisitos: []
+
+  - codigo: 4010600
+    nombre: Biología Celular y Molecular
+    prerrequisitos: []
+    correquisitos: [4012412, 4012413]
+
+  - codigo: 4012412
+    nombre: Bioquímica Biomédica
+    prerrequisitos: [4008611, 4008603]
+    correquisitos: []
+
+  - codigo: 4012413
+    nombre: Laboratorio de Bioquímica Biomédica
+    prerrequisitos: []
+    correquisitos: [4012412]
+
+  - codigo: 4012414
+    nombre: Bioética
+    prerrequisitos: [4012404]
+    correquisitos: []
+
+  - codigo: 4012407
+    nombre: Prácticas Académicas Comunidad
+    prerrequisitos: [4012406, 4012403]
+    correquisitos: [4012405]
+
+  - codigo: 4012405
+    nombre: Metodología de la Investigación Cuantitativa
+    prerrequisitos: [4012403, 4007605]
+    correquisitos: []
+
+  - codigo: 9040103
+    nombre: English 3
+    prerrequisitos: [9040102]
+    correquisitos: []
+
+nivel_4:
+  - codigo: 4012420
+    nombre: Biotecnología Biomédica
+    prerrequisitos: [4010600]
+    correquisitos: []
+
+  - codigo: 4012421
+    nombre: Laboratorio de Biotecnología Biomédica
+    prerrequisitos: []
+    correquisitos: [4012420]
+
+  - codigo: 4012416
+    nombre: Fisioanatomía Biomédica
+    prerrequisitos: [4012412]
+    correquisitos: []
+
+  - codigo: 4012417
+    nombre: Laboratorio de Fisioanatomía Biomédica
+    prerrequisitos: []
+    correquisitos: [4012416]
+
+  - codigo: 4008613
+    nombre: Fisicoquímica Básica
+    prerrequisitos: [4007604, 4008603]
+    correquisitos: []
+
+  - codigo: 4008607
+    nombre: Laboratorio Fisicoquímica Básica
+    prerrequisitos: []
+    correquisitos: [4008613]
+
+  - codigo: 4010602
+    nombre: Microbiología Biomédica
+    prerrequisitos: [4010600]
+    correquisitos: []
+
+  - codigo: 4010603
+    nombre: Laboratorio de Microbiología Biomédica
+    prerrequisitos: []
+    correquisitos: [4010602]
+
+  
